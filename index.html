@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Слой — маркетплейс AI-специалистов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="#">СЛОЙ<span>↗</span></a>
+    <nav><a href="#catalog">Каталог</a><a href="#how">Как это работает</a><a href="#creators">Исполнителям</a></nav>
+    <div class="nav-actions"><button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" title="Переключить тему"><span class="theme-icon">☀</span></button><button class="ghost">Войти</button><button class="primary">Разместить продукт</button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><i></i> 240+ решений уже работают</div>
+      <h1>AI, который<br><span>делает дело.</span></h1>
+      <p>Готовые агенты, промпты, автоматизации и чат-боты от проверенных AI-специалистов.</p>
+      <div class="search"><span>⌕</span><input id="search" placeholder="Что хотите автоматизировать?" /><button>Найти →</button></div>
+      <div class="quick"><span>Популярное:</span><button data-search="продажи">Продажи</button><button data-search="контент">Контент</button><button data-search="telegram">Telegram</button><button data-search="аналитика">Аналитика</button></div>
+      <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+      <div class="float-card fc-one"><span>⚡</span><b>Контент-план готов</b><small>32 публикации за 48 сек</small></div>
+      <div class="float-card fc-two"><span>↗</span><b>+18 новых лидов</b><small>Telegram-агент · сегодня</small></div>
+    </section>
+
+    <section class="catalog" id="catalog">
+      <div class="section-head"><div><span class="kicker">КАТАЛОГ</span><h2>Выберите своего<br>цифрового сотрудника</h2></div><button class="all">Смотреть все 240 →</button></div>
+      <div class="filters" role="tablist"><button class="active" data-filter="all">Все решения <sup>240</sup></button><button data-filter="Агенты">AI-агенты <sup>86</sup></button><button data-filter="Промпты">Промпты <sup>64</sup></button><button data-filter="Автоматизация">Автоматизации <sup>53</sup></button><button data-filter="Чат-бот">Чат-боты <sup>37</sup></button></div>
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <section class="telegram" id="how">
+      <div><span class="tg-icon">➤</span><span class="kicker light">ВСЁ В TELEGRAM</span><h2>Подключите.<br>Напишите. Готово.</h2><p>Не нужно изучать новые интерфейсы. Ваш AI-специалист живёт там же, где и команда.</p><button class="white">Посмотреть Telegram-решения →</button></div>
+      <div class="phone"><div class="phone-top"><span>‹</span><b>Слой · Sales Agent</b><i>•••</i></div><div class="chat"><div class="bubble in">Доброе утро! Я нашёл 18 новых лидов и подготовил персональные сообщения.</div><div class="bubble out">Покажи самые горячие</div><div class="bubble in leads"><b>🔥 5 лидов с высоким потенциалом</b><br>Средний чек: 87 000 ₽<br><button>Открыть отчёт</button></div></div><div class="input">Сообщение <span>➤</span></div></div>
+    </section>
+
+    <section class="creator" id="creators"><span class="kicker">ДЛЯ СОЗДАТЕЛЕЙ</span><h2>Вы умеете<br>работать с AI?<br><em>Монетизируйте это.</em></h2><p>Публикуйте решения, находите клиентов и получайте регулярный доход с подписок.</p><button class="primary big">Стать исполнителем →</button><div class="stats"><div><b>12,4 млн ₽</b><span>заработали авторы</span></div><div><b>3 800+</b><span>активных клиентов</span></div><div><b>8%</b><span>комиссия платформы</span></div></div></section>
+  </main>
+
+  <footer><a class="logo" href="#">СЛОЙ↗</a><p>Маркетплейс AI-специалистов</p><span>© 2026 · Сделано людьми и AI</span></footer>
+
+  <dialog id="demo"><button class="close" aria-label="Закрыть">×</button><div class="demo-label">ИНТЕРАКТИВНОЕ ДЕМО</div><h3 id="demoTitle"></h3><div id="demoChat" class="demo-chat"></div><form id="demoForm"><input id="demoInput" placeholder="Поставьте задачу агенту…" autocomplete="off"><button>➤</button></form><small>Демо работает в ознакомительном режиме</small></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
